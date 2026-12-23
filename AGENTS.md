@@ -1,5 +1,11 @@
 # Agent instructions
 
+## Repository status
+
+`homelabs` contains historical/reference operational runbooks (Talos cluster setup, hardware allocation, CI/CD, Cloudflare tunneling, local port-forward checks).
+
+- **Live source of truth:** For current Proxmox/Talos VM state, Opal network reservations, Flux manifests, and cluster administration, consult `homelab-infrastructure/README.md` and `homelab-harness/homelab/README.md` first — do not assume IP addresses or cluster layouts documented here are current without live verification.
+
 <!-- portable-secret-safety:start -->
 ## Credential and diagnostic safety
 
